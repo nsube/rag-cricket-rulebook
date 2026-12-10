@@ -4,6 +4,8 @@ A small pilot study of retrieval-augmented generation (RAG) on a single technica
 
 Three-student team project, Natural Language Processing course (DSCI 6004), University of New Haven, Fall 2025. Team: Ronik Karki, Kalam Uddin, Nischal Subedi. Course instructor: Prof. Khaled Sayed.
 
+Preprint: Karki, R., Uddin, K., Subedi, N. (2026). Comparing Accuracy and Faithfulness in Retrieval-Augmented Question Answering over a Technical Rulebook: A Pilot Study. Zenodo. https://doi.org/10.5281/zenodo.25062667
+
 ## What we built
 
 The rulebook PDF is split into overlapping chunks (1,200 tokens, 100-token overlap), embedded with all-MiniLM, and stored in ChromaDB. For each question the top 3 chunks are retrieved by cosine similarity and passed to the model with a prompt that tells it to answer only from the context, keep the answer brief, and name the law it used. Three local models were run through the same pipeline in Ollama, with no fine-tuning:
@@ -31,17 +33,17 @@ The most accurate model was not the most faithful one. With 14 questions that ga
 
 ## The limit we are working on
 
-Both scores are automatic. No person rated the answers, so the faithfulness score itself has never been checked against human judgement. The `validation/` folder contains a rating pack for exactly that check: the 42 answers (14 questions × 3 models) rated blind by hand on a 1–5 scale, then compared with the automatic score using Spearman correlation, with Cohen's kappa if a second rater takes part.
+Both scores are automatic. No person rated the answers, so the faithfulness score itself has never been validated against human judgement. The validation/ folder holds the pack for that check: a rating form for all 42 answers, blinded, with instructions. Until it is done, the faithfulness numbers should be read with care.
 
 ## How to run
 
-Open `Cricketrulebook.ipynb` and run the cells in order. It installs its dependencies, pulls the Ollama models, builds the vector store from the rulebook PDF, runs the three models on the 14 questions, and computes the scores.
+Open `Cricketrulebook.ipynb` and run the cells in order. It installs its dependencies, pulls the Ollama models, builds the index and runs the evaluation.
 
 ## Files
 
 - `Cricketrulebook.ipynb` — the full pipeline and evaluation notebook.
 - `RAG_for_Cricket_Rules_Report.pdf` — the project report: method, results and limitations.
-- `Mens_Standard_ODI_Playing_Conditions-Effective_December_2023.pdf` — the ICC rulebook, the document the system answers from.
+- `Mens_Standard_ODI_Playing_Conditions-Effective_December_2023.pdf` — the ICC rulebook, the document under study.
 - `Demo_Presentation.pdf` — the project demo presentation.
 - `validation/` — the human-rating pack for validating the automatic faithfulness score.
 
