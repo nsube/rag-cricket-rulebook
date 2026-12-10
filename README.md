@@ -4,7 +4,7 @@ A small pilot study of retrieval-augmented generation (RAG) on a single technica
 
 Three-student team project, Natural Language Processing course (DSCI 6004), University of New Haven, Fall 2025. Team: Ronik Karki, Kalam Uddin, Nischal Subedi. Course instructor: Prof. Khaled Sayed.
 
-Preprint: Karki, R., Uddin, K., Subedi, N. (2026). Comparing Accuracy and Faithfulness in Retrieval-Augmented Question Answering over a Technical Rulebook: A Pilot Study. Zenodo. https://doi.org/10.5281/zenodo.25062667
+Preprint: Subedi, N., Karki, R., & Uddin, K. (2026). Comparing Accuracy and Faithfulness in Retrieval-Augmented Question Answering over a Technical Rulebook: A Pilot Study. Zenodo. https://doi.org/10.5281/zenodo.25062667
 
 ## What we built
 
