@@ -40,6 +40,9 @@ Open `Cricketrulebook.ipynb` and run the cells in order. It installs its depende
 ## Files
 
 - `Cricketrulebook.ipynb` — the full pipeline and evaluation notebook.
+- `RAG_for_Cricket_Rules_Report.pdf` — the project report: method, results and limitations.
+- `Mens_Standard_ODI_Playing_Conditions-Effective_December_2023.pdf` — the ICC rulebook, the document the system answers from.
+- `Demo_Presentation.pdf` — the project demo presentation.
 - `validation/` — the human-rating pack for validating the automatic faithfulness score.
 
 Original team repository: https://github.com/dRoTDM/ragforcricketrules
